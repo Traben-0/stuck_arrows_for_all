@@ -1,5 +1,5 @@
 modLoader = "javafml"
-loaderVersion = "[2,)"
+loaderVersion = "[12,)"
 #issueTrackerURL = ""
 license = "GNU LGPL 3.0"
 
@@ -11,19 +11,19 @@ authors = "Traben"
 description = '''
 Lets arrows stick into most mobs, not just players.
 '''
-logoFile = "icon.png"
+iconFile = "icon.png"
 
 [[dependencies.entity_pin_cushions]]
 modId = "neoforge"
 type = "required"
-versionRange = "[20,)"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "CLIENT"
 
 [[dependencies.entity_pin_cushions]]
 modId = "minecraft"
 type = "required"
-versionRange = "[1.21.4,)"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "CLIENT"
 
